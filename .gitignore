@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Audio and trained models are large
+data/
+*.wav
+models/
+*.nam
+
+# LTspice output
+*.raw
+*.log
+*.net
+*.op.raw
+
+# macOS
+.DS_Store
